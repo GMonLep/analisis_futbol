@@ -11,7 +11,9 @@ dependencies = [
     "ipython>=8.10",
     "jupyterlab>=3.0",
     "notebook",
-    "kedro~=1.3.1"
+    "kedro~=1.3.1",
+    "sqlite-utils>=3.39",
+    "pandas>=2.3.3",
 ]
 
 [project.scripts]
@@ -81,3 +83,6 @@ select = [
     "T201", # Print Statement
 ]
 ignore = ["E501"]  # Ruff format takes care of line-too-long
+
+[tool.kedro_telemetry]
+project_id = "4887ce184ecb45878a6ab2b6ccb8a74b"
