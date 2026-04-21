@@ -3,7 +3,7 @@
 # Documentation for this file format can be found in "The Data Catalog"
 # Link: https://docs.kedro.org/en/stable/catalog-data/introduction/#data-catalog
 
-_sqlite: &_sqlite
+_sqlite: &sqlite
   con: sqlite:///data/01_raw/database.sqlite
 
 country:
